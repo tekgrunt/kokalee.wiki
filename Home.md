@@ -1,1 +1,1 @@
-![Kokalee: Fog Computing for Teams](Welcome to the kokalee wiki!)
+![](https://github.com/tekgrunt/kokalee/blob/master/images/logo_candidate1.png)
