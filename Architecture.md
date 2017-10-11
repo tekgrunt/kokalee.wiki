@@ -14,6 +14,7 @@ Applications interested in:
 https://pouchdb.com/
 http://www.alpacajs.org/index.html
 https://github.com/nolanlawson/hello-electron-with-pouchdb
+http://formbuilder.readthedocs.io/en/latest/
 
 CouchDB
 Electron
