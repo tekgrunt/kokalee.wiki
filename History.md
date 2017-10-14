@@ -21,7 +21,7 @@ I made the trip to a remote logging camp 400km north of Kitwanga (near Alaska) a
 
 [[https://github.com/tekgrunt/kokalee/wiki/images/history/genesis.jpg]]
 
-At this point the status of this project came into question. I continued to have communication with a project manager named John Beaton a Brinkman Forestry. I produced a detailed report for John and after delays in getting a decision from them about further work decided to sever the working relationship as to avoid any conflicts with the idea that had started to take shape in mind.
+At this point the status of this project came into question. I continued to have communication with a project manager named John Beaton a Brinkman Forestry. I produced a detailed report for John and after delays in getting a decision from them about further work decided to sever the working relationship as to avoid any conflicts with the idea that had started to take shape in mind. My relationship with Brinkman Forestry was officially severed on September 26, 2017.
 
 The report that I produced for Brinkman Forestry can be found at the following link and documents my findings with their software stack - it does not make mention of any of the work I did producing a Raspberry Pi based server.
 
@@ -29,6 +29,13 @@ Brinkman report: https://github.com/tekgrunt/kokalee/wiki/docs/report.pdf
 
 Once I returned from this trip I started talking to people I knew in related industries that had remote working environments where internet connectivity is a challenge. The idea that I had was not related to the function of the app that Brinkan Forestry had created but was related to the challenges of non-connectivity faced by the people in these camps. The connectivity in these remote areas has not changed but people's expectation of connectivity - and the tools they use - has.
 
-My initial idea was to create an plug-and-play communication and file sharing system. That is, create a box that you could plug in and that without any configuration or technical expertise allow users to access through their web browsers
+My initial idea was to create an plug-and-play communication and file sharing system with some sort of blog and admin functionality. That is, create a box that you could plug in and that without any configuration or technical expertise allow users to access through their web browsers. Just finding people and coordinating activities around camp is a real challenge without the cell or internet based tools people have become accustomed to using and having a Slack-like chat client with a few other tools for sharing information would solve a lot of problems.
 
 [[https://github.com/tekgrunt/kokalee/wiki/images/history/camp.jpg]]
+
+After returning from my trip to the north with Brinman Forestry I started tooling around with different configurations for a remote server platform and began researching various open source projects that could be leveraged to achieve the functionality I was after. I got a chat client called Rocket Chat and a file sharing service called Droppy running on a Raspberry Pi. Both projects are written in Node and use MongoDb on the backend.
+
+
+
+
+
