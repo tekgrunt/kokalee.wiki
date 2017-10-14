@@ -10,7 +10,7 @@ In order to make sure the deployment of this second field test went as smoothly 
 
 I had already suspected that their might be a larger business opportunity around the idea of a remote server and purposely never charged them for any of the work or costs associated with purchasing and assembling a Raspberry Pi based server. The following documents are the complete set of invoices and expense I charged Brinkman Forestry for.
 
-* Invoice 1: 
+* Invoice 1: https://github.com/tekgrunt/kokalee/docs/invoice1.pdf
 * Invoice 2:
 * Travel Expenses:
 * Travel Expense Receipts:
