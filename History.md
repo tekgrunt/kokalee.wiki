@@ -8,6 +8,8 @@ After this initial field test there was a window of work that was completed befo
 
 In order to make sure the deployment of this second field test went as smoothly as possible I volunteered to travel to their remote location and help deploy the application and I only asked that they cover my travel expenses. Before making this trip I had proposed using a Raspberry Pi based server to mitigate the relationship between the app and the server. That is, I suggested I could setup a Raspberry Pi server, along with a router, that could be used to allow the instances of their apps to communicate with each other without a connection to the internet. 
 
+[[https://github.com/tekgrunt/kokalee/wiki/images/history/remote.png]]
+
 I had already suspected that their might be a larger business opportunity around the idea of a remote server and purposely never charged them for any of the work or costs associated with purchasing and assembling a Raspberry Pi based server. The following documents are the complete set of invoices and expense I charged Brinkman Forestry for.
 
 * Invoice 1: https://github.com/tekgrunt/kokalee/wiki/docs/invoice1.pdf
