@@ -10,10 +10,10 @@ In order to make sure the deployment of this second field test went as smoothly 
 
 I had already suspected that their might be a larger business opportunity around the idea of a remote server and purposely never charged them for any of the work or costs associated with purchasing and assembling a Raspberry Pi based server. The following documents are the complete set of invoices and expense I charged Brinkman Forestry for.
 
-* Invoice 1: https://github.com/tekgrunt/kokalee/docs/invoice1.pdf
-* Invoice 2:
-* Travel Expenses:
-* Travel Expense Receipts:
+* Invoice 1: https://github.com/tekgrunt/kokalee/wiki/docs/invoice1.pdf
+* Invoice 2: https://github.com/tekgrunt/kokalee/wiki/docs/invoice2.pdf
+* Travel Expenses: https://github.com/tekgrunt/kokalee/wiki/docs/expenses.pdf
+* Travel Expense Receipts: https://github.com/tekgrunt/kokalee/wiki/docs/receipts.zip
 
 I made the trip to a remote logging camp 400km north of Kitwanga (near Alaska) and worked with the team to field test the application. The test was mostly successful an we were able to use it to run their payroll. This test was performed using the Raspberry Pi server and this proved to be a huge improvement over their existing process both in time and ease. Unfortunately my time in the camp was short and the night before I was leaving the Pi picked up a new IP address... I worked late into the night to add functionality to let users add an IP address through the app interface and gave them instructions on how they could determine the IP address of the server. I left the camp and it seemed like everything was working as it should but received news a few days later that there were continuing problems with server IP (most of which I believe to be user error).
 
@@ -21,7 +21,7 @@ At this point the status of this project came into question. I continued to have
 
 The report that I produced for Brinkman Forestry can be found at the following link and documents my findings with their software stack - it does not make mention of any of the work I did producing a Raspberry Pi based server.
 
-Brinkman report:
+Brinkman report: https://github.com/tekgrunt/kokalee/wiki/docs/report.pdf
 
 Once I returned from this trip I started talking to people I knew in related industries that had remote working environments where internet connectivity is a challenge. The idea that I had was not related to the function of the app that Brinkan Forestry had created but was related to the challenges of non-connectivity faced by the people in these camps.
 
