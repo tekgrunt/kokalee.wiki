@@ -33,7 +33,12 @@ My initial idea was to create an plug-and-play communication and file sharing sy
 
 [[https://github.com/tekgrunt/kokalee/wiki/images/history/camp.jpg]]
 
-After returning from my trip to the north with Brinman Forestry I started tooling around with different configurations for a remote server platform and began researching various open source projects that could be leveraged to achieve the functionality I was after. I got a chat client called Rocket Chat and a file sharing service called Droppy running on a Raspberry Pi. Both projects are written in Node and use MongoDb on the backend.
+After returning from my trip to the north with Brinman Forestry I started tooling around with different configurations for a remote server platform and began researching various open source projects that could be leveraged to achieve the functionality I was after. I got a chat client called Rocket Chat and a file sharing service called Droppy running on a Raspberry Pi. Both projects are written in Node and use MongoDb on the backend. Excited about my progress I brought the project to my uncle Sig to see what he thought about what I was doing.
+
+[[https://github.com/tekgrunt/kokalee/wiki/images/history/proto.jpg]]
+
+Sig immediately started poking holes in my business plan but not my idea. His feeling was that the project was too small in scope but recognized that I was looking at a very interesting problem set. Our conversations around connectivity problems at the edge turned into a set of much larger ideas. From my end I realized that if this project was going to be more that a blip on the radar it would need some pretty complex syncing capabilities and Sig recognized that there was an infrastructure problem with the edge of the network that could be solved by creating a cache-on-demand marketplace - the opportunities we see are divergent both in scope and scale but were spawned from the same conversation. Sig pulled in the executive team from his last company which built a hybrid multi-cloud management platform to discuss the execution of some of the ideas that came out of our conversation. Because his idea had started with me I was lucky enough to be included in these conversations with a very impressive executive team and learned that I have stumbled onto a very new and active area of technological development that has a lot of investor interest. Sig and his team have since formed a company and are seeking investment for an idea inspired by these conversations, and I am convinced that the problem I am looking at can be leveraged to bootstrap a company that can generate revenue and fund the development of an underlying technology that is highly saleable.
+
 
 
 
