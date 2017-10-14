@@ -9,4 +9,4 @@ The client server architecture allows us to spread the computational load across
 [[images/hardware/architectureTemplate.png]]
 
 [[images/hardware/internal.jpg]]
-[[images/hardware/external.jpg]]
+[[images/hardware/case.jpg]]
