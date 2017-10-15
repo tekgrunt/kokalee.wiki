@@ -23,4 +23,5 @@ A twig represents a device directly accessing the web application through an int
 A scion is a network extension device that increases the range of the axial node.
 
 
+
 [[https://github.com/tekgrunt/kokalee/wiki/images/architecture/topology.png]]
