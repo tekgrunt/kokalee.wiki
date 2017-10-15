@@ -4,22 +4,23 @@ The problems we are trying to solve involve mobile adhoc networks. I have search
 
 ## Trunk
 
-The trunk is what we are calling our cloud infrastructure. It represents the central 
+The trunk is what we are calling our cloud infrastructure. It represents the central data store and and all data ultimately moves to and from here.
 
 ## Axial Node
 
-Axial nodes represent the mobile servers.
+Axial nodes represent the mobile servers. These are the raspberry Pi based servers that end user devices communicate with. You can read about the technical specifications in the [hardware](https://github.com/tekgrunt/kokalee/wiki/Hardware) section of this wiki.
 
 ## Leaf Node
 
-A leaf node represents an instance of the mobile application. A leaf node does not represent a mobile device accessing the application.
+A leaf node represents an instance of the mobile application that has a local data store.
 
 ## Twig 
 
-A twig represents the direct access of the web application through an internet browser.
+A twig represents a device directly accessing the web application through an internet browser.
 
 ## Scion
 
-A scion is a network extension device. There are a variety of technologies that can be used to fill this role and I have not decided in the technology yet but Ubuiquity has some promising low cost devices for this role.
+A scion is a network extension device that increases the range of the axial node.
+
 
 [[https://github.com/tekgrunt/kokalee/wiki/images/architecture/topology.png]]
