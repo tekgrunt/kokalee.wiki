@@ -22,4 +22,4 @@ A twig represents the direct access of the web application through an internet b
 
 A scion is a network extension device. There are a variety of technologies that can be used to fill this role and I have not decided in the technology yet but Ubuiquity has some promising low cost devices for this role.
 
-[[https://github.com/tekgrunt/kokalee/wiki/images/arhitecture/topology.png]]
+[[https://github.com/tekgrunt/kokalee/wiki/images/architecture/topology.png]]
