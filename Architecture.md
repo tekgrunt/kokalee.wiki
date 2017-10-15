@@ -1,32 +1,23 @@
-This is an evolving set of ideas. I have several applications already running and performing on the Pi but not everything mentioned below (yet)... there is still research and testing going on to see what will work but I think I have a pretty clear idea of how the pieces fit together. 
+New problems require new language to solve and in programming all we have are naming conventions.
 
-The ideal system will have a web interface that serves as a single login point which mediates and provides access to the various applications running. For a variety of reasons we see an advantage in using a system with multiple pis.
+The problems we are trying to solve involve mobile adhoc networks. I have searched through some of the language around graph theory and networking topology and don't like the options that are available as they relate to the infrastructure we are trying to build. As a result I have put together some ideas around how the different components of the system should be labelled and have modelled them on components of a tree.
 
-*Functionality is currently split amongst disjoint applications and 100% integration of all functionality under one app/database is a long ways away and maybe not even desirable.
-*Having multiple pis allows us to create a master-slave system that can also act as a stand alone system in the face of a failure. One of the key selling points for this system is redundancy and if we are going to be successful we have to have a system that is failure proof (or as close to that as we can get). 
+##Trunk
 
-The pis will run their OSs from their SSD card but then share a SSD drive for any write operations. The SD cards have limited write cycles and I know first hand of failures caused by rolling log files, etc. Sharing the same SSD for application data also means that if one piece of hardware goes down the other machine can pick up right where the applications running on the failed machine left off.
+The trunk is what we are calling our cloud infrastructure. It represents the central 
 
+##Axial Node
 
-Applications interested in:
+Axial nodes represent the mobile servers.
 
-https://pouchdb.com/
-http://www.alpacajs.org/index.html
-https://github.com/nolanlawson/hello-electron-with-pouchdb
-http://formbuilder.readthedocs.io/en/latest/
+##Leaf Node
 
-CouchDB
-Electron
+A leaf node represents an instance of the mobile application. A leaf node does not represent a mobile device accessing the application.
 
+##Twig 
 
+A twig represents the direct access of the web application through an internet browser.
 
+##Scion
 
-
-The applications that I have running successfully on the pi at the time of this writing are:
-
-RocketChat: https://rocket.chat/
-Droppy: https://github.com/silverwind/droppy
-KeystoneJS: http://keystonejs.com/
-
-Along with these specific applications I also have notes and experience getting the pis to communicate using the beacon protocol over blue tooth.
-
+A scion is a network extension device. There are a variety of technologies that can be used to fill this role and I have not decided in the technology yet but Ubuiquity has some promising low cost devices for this role.
