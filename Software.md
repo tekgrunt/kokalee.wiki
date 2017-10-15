@@ -13,6 +13,7 @@ https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/
 https://pouchdb.com/ http://www.alpacajs.org/index.html https://github.com/nolanlawson/hello-electron-with-pouchdb http://formbuilder.readthedocs.io/en/latest/
 
 http://hood.ie/
+https://www.codementor.io/pmbanugo/using-pouchdb-and-couchbase-in-an-offline-first-application-5pw2sxs6o
 
 CouchDB Electron
 
