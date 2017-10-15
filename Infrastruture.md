@@ -6,6 +6,6 @@ There are several aspects that have come together to make boot strapping this pr
 ## Cheap / Free Industrial Space
 
 
-[[https://github.com/tekgrunt/kokalee/wiki/images/infrastrcture/exterior.jpg]]
+[[https://github.com/tekgrunt/kokalee/wiki/images/infrastructure/exterior.jpg]]
 
-[[https://github.com/tekgrunt/kokalee/wiki/images/infrastrcture/interior.jpg]]
+[[https://github.com/tekgrunt/kokalee/wiki/images/infrastructure/interior.jpg]]
