@@ -1,4 +1,4 @@
-The way that I came to this project - outlined in history - is also where I recognized the market opportunity.
+The way that I came to this project - outlined in [history](https://github.com/tekgrunt/kokalee/wiki/History) - is also where I recognized the market opportunity.
 
 Satellite coverage for the north is very spotty with a satellite over Alaska and another over northern Alberta (there may be another one over northern Ontario but this was not the region of the map I was focused on when deployed). The further away you get from being directly underneath these satellites the harder it is to get a signal as the dishes approach having to be aimed near horizontal to point at their targets. Also, Satellite internet dishes are not meant to be mobile... these tend to be permanent installations that are installed by contractors working for the service provider (I am not 100% on the cost but while I was in the north I heard $10K referenced). Finally, satellite internet is expensive - the camp I was working from sighted $2 per gigabyte.
 
