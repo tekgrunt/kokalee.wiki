@@ -16,7 +16,7 @@ A leaf node represents an instance of the mobile application that has a local da
 
 ## Twig 
 
-A twig represents a device directly accessing the web application through an internet browser.
+A twig represents a device directly accessing the web application in a way that is read only or requires no local storage.
 
 ## Scion
 
