@@ -24,6 +24,6 @@ A scion is a network extension device that increases the range of the axial node
 
 [[https://github.com/tekgrunt/kokalee/wiki/images/architecture/topology.png]]
 
-The various components of this system can then be further broken down into their technical components.
+The various components of this system can then be further broken down into their technical components. To learn more about the various technical components please visit the [software page](https://github.com/tekgrunt/kokalee/wiki/Software) of this wiki.
 
 [[https://github.com/tekgrunt/kokalee/wiki/images/software/stack.png]]
