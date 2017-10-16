@@ -7,7 +7,7 @@ The project utilizes several 3rd party software projects. These software tools a
 * I am using this application for my chicken scratch but I think it is probably a pretty good collaboration tool for sharing amongst the team as it grows.
 
 [Github](https://github.com/)
-* This one should be obvious since you are probably reading this on a Github Wiki.... not sure there is much to explain about this one. The URL for the project repo is: [github.com/tekgrunt/kokalee](https://github.com/tekgrunt/kokalee)github.com/tekgrunt/kokalee
+* This one should be obvious since you are probably reading this on a Github Wiki.... not sure there is much to explain about this one. The URL for the project repo is: [github.com/tekgrunt/kokalee](https://github.com/tekgrunt/kokalee)
 
 [Slack](https://slack.com/)
 * I think at some point we are going to need to create a hosted version of Rocket Chat so we can eat our own dog food BUT for the time being this is probably the easiest way forward. The URL for the Slack channel we are using is: [kokalee.slack.com](https://kokalee.slack.com)
