@@ -2,7 +2,7 @@
 
 The system that is being proposed uses low cost hardware to deploy mobile wireless intranets that allow groups of people to access web mediated experiences at the edge of the network and beyond. Basically client applications speak with a local server to read and write data from a local central store that will eventually be synced with the cloud.
 
-The client will be a web application that once loaded through the browser can run offline and be used to record data. Once the client comes back into the WAN network the data recorded there would then be synced to the local server. 
+The client will be a web application that once loaded through the browser can run offline and be used to record data. Once the client comes back into the WAN network the data recorded on the mobile intranet would then be synced back to the cloud. 
 
 Eventually I would like to see this system employ device-to-device message passing and data muling (transporting hunks of data from the edge of the network directly to the cloud).
 
