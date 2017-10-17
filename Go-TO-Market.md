@@ -1,8 +1,29 @@
-There are several ways that this project can come to market.
+There are several ways that this project can come to market and this area needs a lot more thought. By the time we are ready to go we need to have a crystal clear plan outlining exactly how we are going to get the project in front of potential clients and what we are going to do to get there.
 
 ## Brinkman Forestry
 In some ways this is the easiest way to get a company to sign on with our product and it is also one that I am not sure about pursuing. As I laid out in the history on this wiki, I got the inspiration for this product while making a trip to the north to help Brinkman deploy their software product. This project in no way has any intellectual property from the work I did for Brinkman but I am worried about the perception and the emotions that might come up if I pitch this to the contact I have there. I had discussed this project with the project manager I was working with and he saw no conflict but I feel like this is maybe not a good place to start... I am going to have a beer with said project manager down the road in Cumberland and will feel it out but I think working some other angles before circling back on Brinkman might be a smarter strategy. If we do connect with them I know they would be good for at least 20 units.
 
 ## Trade Show
 
-I think this is the best way to put this project in fron... got to bed.
+I think this is the best way to put this project in front people that will recognize the oppurtunity. The conference is ________________ and it is being held in Victoria at the end of February. I feel like even with what I have now this could be demoed but the real value is not there yet. I have spoken with the conference organizer and the cost of a table is $950 and tables are assigned on a first come first serve basis. Along with the table we would need some marketing material and to cover travel to Victoria. I think the total costs involved in presenting here would be between $1500 & $2000. In order to demo the software I think removing the password requirement and letting people jut add their email address to gain access would be ideal... we can collet a list of emails to follow up with and have somebody working from a laptop to initiate conversations with each person that logs in - we might even consider making a bot that could guide people through the features once they login.
+
+## Direct Mail
+
+There are approximately 139 tree planting companies in Canada. We could send each company a letter directing them to our website - or landing page - and make some approximation of the return on investment based on geographic responses
+
+## Connections & Serendipity
+
+As per I know a few people. My brother is deeply embedded in the mining community in Prince George and could make some introductions. I am sure that this technology could be applied to many other industries besides forestry and it is just a matter of reaching out and poking the Universe.
+
+## Dance Monkey Circuit
+
+This is my least favorite option but one that I am well positioned to execute. Basically this route means taking the show out to the various tech events around town and speaking at some of them.  This would also mean reaching out to my contacts at the accelerators and asking for introductions, etc.
+
+
+## Lara Hozinsky (sp?)
+
+I completed several RFPs for Lara when the CEO of Carmanah Digital Creative. The RFPs were for various first nations here on the coast and they all had similar requirements for data gathering... GIS was a more central component but I am sure there could be some conversations to be had here.
+
+## Gordon Blunt
+
+One of my best friends on this planet is a whale watching boat captain... we have had a few brief conversations around early iterations of this technology and I think it is a really interesting use case. The boats are mostly within network range but pop-out for a portion of the trips. They also have data sharing requirements with a novel application being that they could let clients access information about what they are seeing.
