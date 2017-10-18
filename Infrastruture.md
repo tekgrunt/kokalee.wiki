@@ -2,7 +2,7 @@ There are several aspects that have come together to make boot strapping this pr
 
 ## Free Cloud Infrastructure
 
-As a way of thanking me for following him into battle on a few failed projects my uncle has offered me a free machine in the data centre located at the Harbour Centre in Vancouver. Unlimited connection to the fibre backbone.
+As a way of thanking me for following him into battle on a few failed projects my uncle has offered me a free machine in the data centre located at the Harbour Centre in Vancouver. Unlimited connection to the fibre backbone and up to 11 physical machines (1 is probably more than enough).
 
 ## Cheap / Free Industrial Space
 
