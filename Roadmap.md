@@ -1,4 +1,4 @@
-The vision for this project is such that we create technology that allows for the creation of adhoc mobile far edge networks with specialized computing devices that can operate off grid and then sync their data to a local network server - or each other - then the cloud whenever connected to the internet. 
+**The vision for this project is such that we create technology that allows for the creation of adhoc mobile far edge networks with general computing devices that can load applications through the web browser in order operate off grid and then sync their data to a local network server - or each other - then the cloud whenever connected to the internet. **
 
 This idea employs mesh networking and fog computing principles. It is an exciting area and I have identified real problems faced by businesses that we can solve.
 
@@ -6,14 +6,6 @@ I originally identified the market opportunity when working for Brinkman Forestr
 
 The types of camps that I am talking about are tent based camps usually reserved for silviculture crews. These camps tend to be from 20 - 120 people in size and the work they do ranges from invasive species removal, tree planting, tree thinning and herbicide spraying. The camps are mobile with most of the labour crew providing their own shelter, usually in the form of tents. The infrastructure they use to function is in the form of trailers and large tent shelters. From what I have seen there is always an office trailer, kitchen trailer, generator set, mess hall (shelter tent) and then a fleet of pickups and crummies (pickup front with a bus-style back fro transporting crews).
 
-I have yet to complete an estimate of the number of camps like this across Canada but a conservative estimate would put it between 500-1000 operating each year (Brinkman runs 20 tree planter camps and so far I have identified 132 tree planting companies in Canada).
+I have yet to complete an estimate of the number of camps like this across Canada but a conservative estimate would put it between 500-1000 operating each year (Brinkman runs 20 tree planter camps and so far I have identified 139 tree planting companies in Canada).
 
 Satellite internet coverage in the north is very spotty. Most of the the satellites are lined up over the USA / Canada border. You can still hit these satellites for a good ways up north but the shot for the dish is almost horizontal and any trees or mountains make finding a location that can work difficult. Also, dished tend to be installed by contractors working for the service provider and are not meant to move. The other issue with satellite is that it is reserved for management only. That is, when satellite is available it costs $2 per gigabyte which ensures that the camps keep a tight lid on it.
-
-In order to bootstrap this project and bring this technology to market I envision several milestones.
-
-Stage 1: Create a mobile network that lets users communicate and share files with each other. This mobile network must be easy to deploy. The hardware should be plug-and-play and give the user feedback about status and allow the user to take action (restart the applications, etc). This mobile network should provide some kind of admin functionality(in order for this to operate offline properly an admin would need to be able to reset passwords, disable accounts, view stats, etc when everything is offline).
-
-Stage 2: Desktop to web sync. The web app for Rocket Chat is wrapped in something called Electron... this project takes web applications and wraps them so that they can be shipped with installers. Electron is JS and I think we could wedge in our syncing code to the desktop application.
-
-Step 3: Mesh networking and relay message passing.
