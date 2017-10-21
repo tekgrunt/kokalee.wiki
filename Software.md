@@ -38,6 +38,10 @@ Good overview of a hood.ie starter app: https://www.codementor.io/pmbanugo/build
 
 https://medium.com/offline-camp/offline-first-resources-2acc5836e9d4
 
+Mapping applications paired with Hood.ie
+http://leafletjs.com/index.html
+https://github.com/hoodiehq/hoodie-app-mapchat
+
 *** The more I look at PWAs the more I am convinced that the Electron route is extraneous
 
 CouchDB Electron
