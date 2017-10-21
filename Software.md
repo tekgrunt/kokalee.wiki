@@ -34,6 +34,8 @@ https://www.codementor.io/pmbanugo/using-pouchdb-and-couchbase-in-an-offline-fir
 https://dzone.com/articles/ntroduction-to-offline-data-storage-and-sync-with-pouchdb-and-couchbase
 https://beebole.com/blog/building-pwa-web-app-android-ios/
 
+Good overview of a hood.ie starter app: https://www.codementor.io/pmbanugo/build-offline-smart-web-apps-with-hoodie-du1087y4l
+
 https://medium.com/offline-camp/offline-first-resources-2acc5836e9d4
 
 *** The more I look at PWAs the more I am convinced that the Electron route is extraneous
