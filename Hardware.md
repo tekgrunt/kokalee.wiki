@@ -10,3 +10,7 @@ The client server architecture allows us to spread the computational load across
 
 [[images/hardware/internal.jpg]]
 [[images/hardware/case.jpg]]
+
+## Client / Server Configuration 
+
+The Pis are setup as client and server writing to the same SSD. The article that was followed to get the initial config is here: https://www.gadgetdaily.xyz/building-a-network-of-raspberry-pis/
