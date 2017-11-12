@@ -1,3 +1,33 @@
+## Year 1: Forestry First
+
+42% of Canada is covered by forest (this country contains 10% of the global forest). Forestry contributed $23 billion to the economy is 2010 - 1.3% of total wages in Canada for a total $8.8 billion. Majority of forestry employees found in Quebec, Ontario and British Columbia.
+
+In the first year we are going to target the forestry industry exclusively. In particular, we are going to target remote bush camps. These camps are as described in the history section and tend to service areas of silviculture.
+
+In a single night of research I was able to find 132 tree planting companies in Canada. Each camp will operate between 1-20 camps per season with my guess at an average being about 5 per. At the beginning of the 2015 seasons there were approximately 72 strictly bush camps supporting tree planters in BC only. Camp sizes range from 18-20 --> 70-100 with the average being 48. 
+
+Data from a census claimed that there were approximately 6600 planters in BC each year... if this number is valid then there should be around 132 camps operating in BC alone during peak season.
+
+Although tree planting is the main silviculture activity it creates a whole host of other camps and crews that operate around it. These symbiotic camps tend to smaller in size but vegetation management, brushing and pruning camps operate on a similar scale. A full list of symbiotic camps are listed below:
+ 
+* Browse Control
+* Vegetation Management
+* Brushing
+* Pruning
+* Silviculture Surveys
+** Tiber cruising
+** Regan delay surveys
+** Stocking surveys
+** Free-to-grow surveys
+* Spacing & Thinning
+* Cone Picking
+* Fire Fighting
+* Site Prep
+* Logging
+
+I have purchased a exhibitor table at the ABCFP Conference in Victoria, BC taking place at the end of February and I believe that my relationship with Brinkman Forestry is such that I will be able to get a field test with them in early April.
+
+
 There are several ways that this project can come to market and this area needs a lot more thought. By the time we are ready to go we need to have a crystal clear plan outlining exactly how we are going to get the project in front of potential clients and what we are going to do to get there.
 
 ## Brinkman Forestry
