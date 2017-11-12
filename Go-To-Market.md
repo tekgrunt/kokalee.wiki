@@ -14,11 +14,7 @@ Although tree planting is the main silviculture activity it creates a whole host
 * Vegetation Management
 * Brushing
 * Pruning
-* Silviculture Surveys
-`` * Tiber cruising
-`` * Regan delay surveys
-`` * Stocking surveys
-`` * Free-to-grow surveys
+* Silviculture Surveys (timber cruising, regan delay surveys, stocking surveys, free-to-grow surveys)
 * Spacing & Thinning
 * Cone Picking
 * Fire Fighting
