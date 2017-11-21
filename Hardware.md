@@ -8,8 +8,10 @@ The client server architecture allows us to spread the computational load across
 
 [[images/hardware/architectureTemplate.png]]
 
-[[images/hardware/internal.jpg]]
-[[images/hardware/case.jpg]]
+[[images/hardware/hardware1.jpg]]
+[[images/hardware/hardware2.jpg]]
+[[images/hardware/hardware3.jpg]]
+[[images/hardware/hardware4.jpg]]
 
 ## Client / Server Configuration 
 
