@@ -1,3 +1,5 @@
+# This page is out of date and needs to be updated
+
 ## High Level
 
 The system that is being proposed uses low cost hardware to deploy mobile wireless intranets that allow groups of people to access web mediated experiences at the edge of the network and beyond. Basically client applications speak with a local server to read and write data from a local central store that will eventually be synced with the cloud.
@@ -6,14 +8,11 @@ The client will be a web application that once loaded through the browser can ru
 
 Eventually I would like to see this system employ device-to-device message passing and data muling (transporting hunks of data from the edge of the network directly to the cloud).
 
-## Progressive Web aApplication
+## Progressive Web Application
 
 It turns out what we are trying to build on the client has a name and that is a progressive web application (PWA). It appears this is a very fairly active area of development with the slogan 'offline first development' and you can find a good entry point into thinking around this on http://offlinefirst.org/.
 
 The client will be written using a framework called [http://hood.ie/](Hood.ie). This framework using PouchDB as a local data store and streamlines the process of building PWAs.
-
-
-
 
 This is an evolving set of ideas. I have several applications already running and performing on the Pi but not everything mentioned below (yet)... there is still research and testing going on to see what will work but I think I have a pretty clear idea of how the pieces fit together.
 
