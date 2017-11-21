@@ -23,9 +23,3 @@ file sharing
 blog / company resources
 customizable forms that can record data in the field
  
-
-Other industries...
-
-Mining 
-Oil exploration
-Far north communities
