@@ -12,7 +12,7 @@ A spot for marketing drivel snippets...
 
 Base principles
 
-* Ease
+* Simple (ease-of-use)
 * Durability
 * Reliability
 * Internal shock mounts
