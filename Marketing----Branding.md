@@ -1,3 +1,5 @@
+EDIT (Jan 8, 2018) Amer Alkhatib has agreed to come onboard as our designer and will take over branding and have final say on messaging. Very excited to have Mr. Alkhatib onboard as this person has some real talent: http://ameralkhatib.com/
+
 Mission statement draft idea...
 
 Expand capability at the edge of the network in order to empower teams and increase productivity.
