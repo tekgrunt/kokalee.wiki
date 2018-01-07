@@ -14,6 +14,20 @@ Base principles
 * Internal shock mounts
 * Weather resistant (specifically not weather proof)
 
+Based on some of the advice I have received regarding our go-to-market plan I have updated some of the marketing snippets and made them less technically focused.
+
+* In an area where no Internet connection is available, instantly allow groups of people to communicate with each other, share files and collect data offline using their existing phones, tablets and laptops.
+* Simple. Durable. Reliable.
+* Process payroll data faster.
+* Increased communication means increased productivity.
+* Serve up important data with an audit trail.
+* Take the Internet with you wherever you go.
+* Create mobile wireless networks of any size.
+* Comes in 12V and 120V configurations.
+* Kokalee is designed to be simple. Just plug it in and go.
+* Data syncs seamlessly to the cloud when an Internet connection becomes available.
+* The Kokalee platform can integrate with existing server-side and app-driven software solutions.
+
 ## Branding
 
 When I was thinking about the branding a lot of things came to mind. The obvious one is that Kokalee is very similar to Kokanee. At first I was really turned off by the similarity but the more I thought about who we are marketing to the more this made sense.
