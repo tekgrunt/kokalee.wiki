@@ -42,3 +42,5 @@ Sig immediately started poking holes in my business plan but not my idea. His fe
 I have continued to work on prototyping a platform that can be used to deploy this technology into the field. The progress of which can be examined in the [architecture](https://github.com/tekgrunt/kokalee/wiki/Architecture), [hardware](https://github.com/tekgrunt/kokalee/wiki/Hardware) and [software](https://github.com/tekgrunt/kokalee/wiki/Software) sections of this of this wiki.
 
 [[https://github.com/tekgrunt/kokalee/wiki/images/history/case.jpg]]
+[[images/hardware/product1.jpg]]
+[[images/hardware/product2.png]]
