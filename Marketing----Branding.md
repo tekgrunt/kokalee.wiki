@@ -27,11 +27,3 @@ Based on some of the advice I have received regarding our go-to-market plan I ha
 * Kokalee is designed to be simple. Just plug it in and go.
 * Data syncs seamlessly to the cloud when an Internet connection becomes available.
 * The Kokalee platform can integrate with existing server-side and app-driven software solutions.
-
-## Branding
-
-When I was thinking about the branding a lot of things came to mind. The obvious one is that Kokalee is very similar to Kokanee. At first I was really turned off by the similarity but the more I thought about who we are marketing to the more this made sense.
-
-The folks that are going to be decision makers in the forestry industry we are marketing to are going to more than likely be beer drinkers and have some strong connections to the beer that they drank (it is almost like having a favorite sports team on Vancouver Island). Even if it is not at the forefront I don't think this association is going to hurt us with this crowd. Also, "Kokalee... how do you spell it?" - "Like Kokanee but with an L".
-
-Keeping with this nostalgia driven association - when coming up with the colours for our logo I tool the old CBC and Lucky Lager logos as inspiration. These are both very iconic brands that have had a strong influence on the coastal fishing and forestry industries.
