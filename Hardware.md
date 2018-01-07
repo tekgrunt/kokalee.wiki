@@ -1,6 +1,6 @@
 An axial node consists of several pieces of hardware cobbled together.
 
-There are two Raspberry Pi's configured as server and client that both write to the same SSD. Both Pi's are connected to a D-Link router which uses DHCP reservation to make sure that the given Pi always responds on the expected IP address.
+There are two Raspberry Pi's configured as server and client that both write to the same SSD. Both Pi's are connected to a D-Link router which uses DHCP reservation to make sure that the given Pi always responds on the expected IP address. One Pi is also hosting its own DNS server so that we can do some DNS-trickery and make the app respond on a given domain when running offline on an axial node. 
 
 The server Pi uses a GPIO ribbon to control the LED panel (we have removed feedback from this panel and made all input through browser) which is the only custom piece of hardware on this project. The client/server relationship between the Pi's is mitigated over the network; however, the possibility exists that we could communicate over the GPIO pins using the control panel as a point of contact.
 
