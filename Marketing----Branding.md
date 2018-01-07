@@ -15,8 +15,6 @@ Base principles
 * Simple (ease-of-use)
 * Durability
 * Reliability
-* Internal shock mounts
-* Weather resistant (specifically not weather proof)
 
 Based on some of the advice I have received regarding our go-to-market plan I have updated some of the marketing snippets and made them less technically focused.
 
@@ -31,3 +29,5 @@ Based on some of the advice I have received regarding our go-to-market plan I ha
 * Kokalee is designed to be simple. Just plug it in and go.
 * Data syncs seamlessly to the cloud when an Internet connection becomes available.
 * The Kokalee platform can integrate with existing server-side and app-driven software solutions.
+* Internal shock mounts.
+* Weather resistant (specifically not weather proof).
