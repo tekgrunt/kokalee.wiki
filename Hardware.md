@@ -7,7 +7,7 @@ The server Pi uses a GPIO ribbon to control the LED panel (we have removed feedb
 The client server architecture allows us to spread the computational load across multiple devices creating a more responsive system while allowing us some room to allow applications to exist in silos - this is extremely helpful in the early days while we will chasing features and not performance. The other benefit of having two machines in each device is that we can create a fail safe system. That is, if one device fails the other device can be instructed to take over hosting all applications and notify admin of impending failure while maintaining functionality. In order for this project to be successful it is going to need to be failure proof.
 
 [[images/hardware/architectureTemplate.png]]
-The images showing the internal components are one iteration from current builds... the components are mostly the same but things are a little bit cleaner. Will update images soon.
+The images showing the internal components are one iteration behind the current build... the components are mostly the same but things are a little bit cleaner. Will update images soon.
 [[images/hardware/hardware1.jpg]]
 [[images/hardware/hardware2.jpg]]
 [[images/hardware/hardware3.jpg]]
