@@ -20,7 +20,7 @@ A twig represents a device directly accessing the web application in a way that 
 
 ## Scion
 
-A scion is a network extension device that increases the range of the axial node.
+A scion is a network extension device that increases the range of the axial node. Currently examining Ubiquity Unifi mesh networkign products for this purpose.
 
 [[https://github.com/tekgrunt/kokalee/wiki/images/architecture/topology.png]]
 
