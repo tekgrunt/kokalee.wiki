@@ -7,8 +7,11 @@ New logo EPS: https://github.com/tekgrunt/kokalee/wiki/images/branding/KokaleeLo
 Colour Values
 ----------------------
 Green:      #CACD4D     202,205,77
+
 Orange:     #B48A33     180,138,51
+
 Grey:       #716C66     113,108,102
+
 Background: #34312D     52,49,45
 
 
