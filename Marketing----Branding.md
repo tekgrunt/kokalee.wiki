@@ -2,6 +2,10 @@ EDIT (Jan 6, 2018) Amer Alkhatib has agreed to come onboard as our designer and 
 
 Early marketing doc:  https://github.com/tekgrunt/kokalee/wiki/docs/marketing/Kokalee_TwoPager_V2.pdf
 
+New logo EPS: https://github.com/tekgrunt/kokalee/wiki/images/branding/KokaleeLogo.eps
+
+[[images/branding/logoSheet.png]]
+
 ## Little Bits
 
 Mission statement draft idea...
