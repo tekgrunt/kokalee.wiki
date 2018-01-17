@@ -1,6 +1,4 @@
-
-![](https://github.com/tekgrunt/kokalee/blob/master/images/Kokalee_newLogo.png)
-
+[[images/Kokalee_newLogo.png]]
 
 Kokalee creates mobile intranets that can be used by a wide variety of stake holders working at the edge of the network and beyond.
 
