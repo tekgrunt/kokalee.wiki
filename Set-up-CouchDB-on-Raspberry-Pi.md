@@ -58,7 +58,7 @@ rm erlang_solutions.asc
 
 This section contains the baseline CouchDB configuration instructions. Read the official [Configuring CouchDB](http://docs.couchdb.org/en/latest/config/index.html) documentation for more advanced options.
 
-To configure the application to allow external HTTP access, add the following line to the `[chttpd]` section of `/opt/couchdb/etc/local.ini` (NOTE: this option may not be necessary or desirable in production since Hoodie will likely run on the same host and handle all interactions with CouchDB):
+To configure the application to allow external HTTP access, add the following line to the `[chttpd]` section of `/opt/couchdb/etc/local.ini` (**NOTE**: this option may not be necessary or desirable in production since Hoodie will likely run on the same host and act as a middle man for all interactions with CouchDB):
 
 ```
 bind_address = 0.0.0.0
