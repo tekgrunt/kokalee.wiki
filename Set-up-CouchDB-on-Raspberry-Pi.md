@@ -57,7 +57,7 @@ rm erlang_solutions.asc
 
 # Configuration
 
-This section contains the baseline CouchDB configuration instructions. Read the official [Configuring CouchDB](http://docs.couchdb.org/en/latest/config/index.html) documentation for more advanced options.
+This section outlines the baseline CouchDB configuration instructions. Read the official [Configuring CouchDB](http://docs.couchdb.org/en/latest/config/index.html) documentation for more advanced options.
 
 To configure the application to allow external HTTP access, add the following line to the `[chttpd]` section of `/opt/couchdb/etc/local.ini` (**NOTE**: this option may not be necessary or desirable in production since Hoodie will likely run on the same host and act as a middle man for all interactions with CouchDB):
 
@@ -103,7 +103,7 @@ Create the file `/etc/logrotate.d/couchdb` and add the following lines to it (e.
 
 # Service
 
-This section describes how to ensure that CouchDB starts automatically whenever the Raspberry Pi boots up. Based on James Coyle's blog post [Add systemd Startup Script For CouchDB](https://www.jamescoyle.net/how-to/2527-add-systemd-startup-script-for-couchdb).
+This section describes how to ensure that CouchDB starts automatically whenever the Raspberry Pi boots up. It is based on James Coyle's blog post [Add systemd Startup Script For CouchDB](https://www.jamescoyle.net/how-to/2527-add-systemd-startup-script-for-couchdb).
 
 Create the file `/etc/systemd/system/couchdb.service` and add the following lines to it (e.g. `sudo vi /etc/systemd/system/couchdb.service`):
 
