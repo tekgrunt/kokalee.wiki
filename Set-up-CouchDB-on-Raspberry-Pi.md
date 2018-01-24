@@ -45,7 +45,7 @@ rm -rf apache-couchdb-2.1.1*
 
 # Configuration
 
-To configure the application to allow external HTTP access, add the following line to the `chttpd` section of `/opt/couchdb/etc/local.ini`:
+To configure the application to allow external HTTP access, add the following line to the `[chttpd]` section of `/opt/couchdb/etc/local.ini`:
 
 ```
 bind_address = 0.0.0.0
@@ -58,8 +58,14 @@ Redirect application logs to the syslog daemon by adding the following lines to 
 writer = syslog
 ```
 
-Specify the application's data directory by adding the following to the `[couchdb] section of `/opt/couchdb/etc/local.ini`:
+Specify the application's data directory by adding the following to the `[couchdb]` section of `/opt/couchdb/etc/local.ini`:
 
 ```
 database_dir = /var/lib/couchdb
+```
+
+Increase the durability of document writes by adding the following line to the `[couchdb]` section of `/opt/couchdb/etc/local.ini`:
+
+```
+delayed_commits = false
 ```
