@@ -84,6 +84,22 @@ Increase the durability of document writes by adding the following line to the `
 delayed_commits = false
 ```
 
+# Logging
+
+It is best practice to rotate log files on a regular basis to prevent them from ballooning out of control over time. This section describes how to configure logrotate to do so automatically and periodically.
+
+Create the file `/etc/logrotate.d/couchdb` and add the following lines to it (e.g. `sudo vi /etc/logrotate.d/couchdb`:
+
+```
+/var/log/couchdb/couch.log {
+  weekly
+  rotate 8
+  compress
+  notifempty
+  missingok
+}
+```
+
 # Service
 
 This section describes how to ensure that CouchDB starts automatically whenever the Raspberry Pi boots up. Based on James Coyle's blog post [Add systemd Startup Script For CouchDB](https://www.jamescoyle.net/how-to/2527-add-systemd-startup-script-for-couchdb).
@@ -113,24 +129,10 @@ sudo systemctl enable couchdb.service
 sudo systemctl start couchdb.service
 ```
 
-# Logging
+# Node Setup
 
-It is best practice to rotate log files on a regular basis to prevent them from ballooning out of control over time. This section describes how to configure logrotate to do so automatically and periodically.
-
-Create the file `/etc/logrotate.d/couchdb` and add the following lines to it (e.g. `sudo vi /etc/logrotate.d/couchdb`:
-
-```
-/var/log/couchdb/couch.log {
-  weekly
-  rotate 12
-  compress
-  notifempty
-  missingok
-}
-```
+Follow the instructions from the official [First-Time Setup](http://docs.couchdb.org/en/latest/install/setup.html#install-setup) documentation to configure CouchDB as a single node. Since the bind address was already configured in a previous step of this guide, be sure to leave that field of the setup tab blank.
 
 # Conclusion
 
 CouchDB should now be up and running and configured to start automatically as a system service with log files automatically rotated on a weekly basis. You can manage the application in a web browser with CouchDB's Fauxton UI (e.g. http://192.168.0.48:5984/_utils/).
-
-NOTE: Be sure to create a new server administrator user at this point by clicking the account icon in the left sidebar in Fauxton and then entering a username and password.
