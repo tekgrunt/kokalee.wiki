@@ -130,9 +130,9 @@ sudo systemctl enable couchdb.service
 sudo systemctl start couchdb.service
 ```
 
-# Node Setup
+# Cluster Setup
 
-Follow the instructions from the official [First-Time Setup](http://docs.couchdb.org/en/latest/install/setup.html#install-setup) documentation to configure CouchDB as a single node. Since the bind address was already configured in a previous step of this guide, be sure to leave that field of the setup tab blank.
+Follow the instructions from the official [First-Time Setup](http://docs.couchdb.org/en/latest/install/setup.html#install-setup) documentation to configure CouchDB as a single-node cluster. Since the bind address was already configured in a previous step of this guide, be sure to leave that field of the setup tab blank.
 
 # Conclusion
 
