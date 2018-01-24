@@ -87,7 +87,7 @@ delayed_commits = false
 
 # Logging
 
-It is best practice to rotate log files on a regular basis to prevent them from ballooning out of control over time. This section describes how to configure logrotate to do so automatically and periodically.
+It is best practice to rotate log files on a regular basis to prevent them from ballooning out of control over time. This section describes how to configure logrotate to do so periodically (once a week) to a maximum of eight times each.
 
 Create the file `/etc/logrotate.d/couchdb` and add the following lines to it (e.g. `sudo vi /etc/logrotate.d/couchdb`:
 
