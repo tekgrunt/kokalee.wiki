@@ -19,7 +19,7 @@ sudo apt --no-install-recommends -y install build-essential pkg-config erlang li
 
 # add couchdb user and home
 sudo useradd -d /home/couchdb couchdb
-sudo mkdir /home/couchdb
+sudo mkdir -p /home/couchdb
 sudo chown couchdb:couchdb /home/couchdb
 
 # get CouchDB source
@@ -78,7 +78,30 @@ delayed_commits = false
 
 This section describes how to ensure that CouchDB starts automatically whenever the Raspberry Pi boots up. Based on James Coyle's blog post [Add systemd Startup Script For CouchDB](https://www.jamescoyle.net/how-to/2527-add-systemd-startup-script-for-couchdb).
 
-TODO
+Create the file `/etc/systemd/system/couchdb.service` and add the following lines to it (e.g. `sudo vi /etc/systemd/system/couchdb.service`):
+
+```bash
+[Unit]
+Description=Apache CouchDB
+After=network.target
+ 
+[Service]
+Type=simple
+User=couchdb
+ExecStart=/opt/couchdb/bin/couchdb
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Execute the following statements to enable and start the service:
+
+```bash
+systemctl daemon-reload
+systemctl enable couchdb.service
+systemctl start couchdb.service
+```
 
 # Conclusion
 
