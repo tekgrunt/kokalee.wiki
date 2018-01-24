@@ -85,7 +85,7 @@ Create the file `/etc/systemd/system/couchdb.service` and add the following line
 [Unit]
 Description=Apache CouchDB
 After=network.target
- 
+
 [Service]
 Type=simple
 User=couchdb
