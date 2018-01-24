@@ -98,9 +98,9 @@ WantedBy=multi-user.target
 Execute the following statements to enable and start the service:
 
 ```bash
-systemctl daemon-reload
-systemctl enable couchdb.service
-systemctl start couchdb.service
+sudo systemctl daemon-reload
+sudo systemctl enable couchdb.service
+sudo systemctl start couchdb.service
 ```
 
 # Conclusion
