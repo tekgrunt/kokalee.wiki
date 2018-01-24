@@ -4,5 +4,5 @@ Headlessly set the SSID (wifi - network & password): https://www.raspberrypi.org
 
 ## Set up CouchDB
 
-* On [Raspberry Pi](../Set-up-CouchDB-on-Raspberry-Pi)
+* On [Raspberry Pi](./Set-up-CouchDB-on-Raspberry-Pi)
 * On [macOS](http://docs.couchdb.org/en/latest/install/mac.html)
