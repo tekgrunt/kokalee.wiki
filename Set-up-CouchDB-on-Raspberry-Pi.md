@@ -50,7 +50,8 @@ sudo chmod go-rx /var/log/couchdb
 
 # clean up
 cd ..
-rm -rf apache-couchdb-2.1.1*
+rm -rf apache-couchdb-2.1.1/
+rm apache-couchdb-2.1.1.tar.gz
 rm erlang_solutions.asc
 ```
 
