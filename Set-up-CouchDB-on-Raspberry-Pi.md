@@ -42,6 +42,7 @@ sudo chmod go-rx /var/lib/couchdb
 
 # create the application log file and make sure its contents are not accessible to other users
 sudo mkdir -p /var/log/couchdb
+sudo touch /var/log/couchdb/couch.log
 sudo chown -R couchdb:couchdb /var/log/couchdb
 sudo chmod go-rx /var/log/couchdb
 
@@ -110,8 +111,24 @@ sudo systemctl enable couchdb.service
 sudo systemctl start couchdb.service
 ```
 
+# Logging
+
+It is best practice to rotate log files on a regular basis to prevent them from ballooning out of control over time. This section describes how to configure logrotate to do so automatically and periodically.
+
+Create the file `/etc/logrotate.d/couchdb` and add the following lines to it (e.g. `sudo vi /etc/logrotate.d/couchdb`:
+
+```
+/var/log/couchdb/couch.log {
+  weekly
+  rotate 12
+  compress
+  notifempty
+  missingok
+}
+```
+
 # Conclusion
 
-CouchDB should now be up and running and configured to start automatically as a system service. You can manage the application in a web browser with CouchDB's Fauxton UI (e.g. http://192.168.0.48:5984/_utils/).
+CouchDB should now be up and running and configured to start automatically as a system service with log files automatically rotated on a weekly basis. You can manage the application in a web browser with CouchDB's Fauxton UI (e.g. http://192.168.0.48:5984/_utils/).
 
-NOTE: Be sure to create a new server administrator user with by clicking the account icon in the left sidebar in Fauxton and then entering a username and password.
+NOTE: Be sure to create a new server administrator user at this point by clicking the account icon in the left sidebar in Fauxton and then entering a username and password.
