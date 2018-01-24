@@ -4,6 +4,8 @@ Instructions for installing, configuring and launching CouchDB as a service on R
 
 These instructions are based on Andy Felong's blog post [CouchDB 2.1 on Raspberry Pi (Raspbian Stretch)](http://andyfelong.com/2017/09/couchdb-2-1-on-raspberry-pi-raspbian-stretch/). They were modified for the latest version of CouchDB (2.1.1 as of this writing). It is assumed that you are installing on a Raspberry Pi 3 Model B with Raspbian Stretch.
 
+Execute the following commands on the Raspberry Pi itself:
+
 ```bash
 # update packages & OS
 sudo apt update
