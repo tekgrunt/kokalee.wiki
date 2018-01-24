@@ -32,4 +32,34 @@ make release
 # copy built release to couchdb user home directory
 sudo cp -Rp rel/couchdb /opt/couchdb
 sudo chown -R couchdb:couchdb /opt/couchdb
+
+# create the application data directory and make sure its contents are not accessible to other users
+sudo mkdir -p /var/lib/couchdb
+sudo chown -R couchdb:couchdb /var/lib/couchdb
+sudo chmod go-rx /var/lib/couchdb
+
+# clean up
+cd ..
+rm -rf apache-couchdb-2.1.1*
+```
+
+# Configuration
+
+To configure the application to allow external HTTP access, add the following line to the `chttpd` section of `/opt/couchdb/etc/local.ini`:
+
+```
+bind_address = 0.0.0.0
+```
+
+Redirect application logs to the syslog daemon by adding the following lines to `/opt/couchdb/etc/local.ini`:
+
+```
+[log]
+writer = syslog
+```
+
+Specify the application's data directory by adding the following to the `[couchdb] section of `/opt/couchdb/etc/local.ini`:
+
+```
+database_dir = /var/lib/couchdb
 ```
