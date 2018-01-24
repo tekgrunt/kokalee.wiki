@@ -1,6 +1,8 @@
-These instructions are based on Andy Felong's blog post [CouchDB 2.1 on Raspberry Pi (Raspbian Stretch)](http://andyfelong.com/2017/09/couchdb-2-1-on-raspberry-pi-raspbian-stretch/). They were modified for the latest version of CouchDB (2.1.1 as of this writing). They assume that you are installing on a Raspberry Pi 3 Model B with Raspbian Stretch installed.
+Instructions for installing, configuring and launching CouchDB as a service on Raspberry Pi.
 
 # Installation
+
+These instructions are based on Andy Felong's blog post [CouchDB 2.1 on Raspberry Pi (Raspbian Stretch)](http://andyfelong.com/2017/09/couchdb-2-1-on-raspberry-pi-raspbian-stretch/). They were modified for the latest version of CouchDB (2.1.1 as of this writing). It is assumed that you are installing on a Raspberry Pi 3 Model B with Raspbian Stretch.
 
 ```bash
 # update packages & OS
@@ -45,6 +47,8 @@ rm -rf apache-couchdb-2.1.1*
 
 # Configuration
 
+This section contains the baseline CouchDB configuration instructions. Read the official [Configuring CouchDB](http://docs.couchdb.org/en/latest/config/index.html) documentation for more advanced options.
+
 To configure the application to allow external HTTP access, add the following line to the `[chttpd]` section of `/opt/couchdb/etc/local.ini`:
 
 ```
@@ -69,3 +73,15 @@ Increase the durability of document writes by adding the following line to the `
 ```
 delayed_commits = false
 ```
+
+# Service
+
+This section describes how to ensure that CouchDB starts automatically whenever the Raspberry Pi boots up. Based on James Coyle's blog post [Add systemd Startup Script For CouchDB](https://www.jamescoyle.net/how-to/2527-add-systemd-startup-script-for-couchdb).
+
+TODO
+
+# Conclusion
+
+CouchDB should now be up and running and configured to start automatically as a system service. You can manage the application in a web browser with CouchDB's Fauxton UI (e.g. http://192.168.0.48:5984/_utils/).
+
+NOTE: Be sure to create a new server administrator user with by clicking the account icon in the left sidebar in Fauxton and then entering a username and password.
