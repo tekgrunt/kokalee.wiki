@@ -40,6 +40,11 @@ sudo mkdir -p /var/lib/couchdb
 sudo chown -R couchdb:couchdb /var/lib/couchdb
 sudo chmod go-rx /var/lib/couchdb
 
+# create the application log file and make sure its contents are not accessible to other users
+sudo mkdir -p /var/log/couchdb
+sudo chown -R couchdb:couchdb /var/log/couchdb
+sudo chmod go-rx /var/log/couchdb
+
 # clean up
 cd ..
 rm -rf apache-couchdb-2.1.1*
@@ -56,11 +61,12 @@ To configure the application to allow external HTTP access, add the following li
 bind_address = 0.0.0.0
 ```
 
-Redirect application logs to the syslog daemon by adding the following lines to `/opt/couchdb/etc/local.ini`:
+Set the application log file by adding the following lines to `/opt/couchdb/etc/local.ini`:
 
 ```
 [log]
-writer = syslog
+writer = file
+file = /var/log/couchdb/couch.log
 ```
 
 Specify the application's data directory by adding the following to the `[couchdb]` section of `/opt/couchdb/etc/local.ini`:
