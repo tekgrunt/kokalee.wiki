@@ -33,16 +33,16 @@ cd apache-couchdb-2.1.1
 ./configure
 make release
 
-# copy built release to couchdb user home directory
+# copy built release to its permanent home
 sudo cp -Rp rel/couchdb /opt/couchdb
 sudo chown -R couchdb:couchdb /opt/couchdb
 
-# create the application data directory and make sure its contents are not accessible to other users
+# create the application data directory and make sure its contents are not accessible to other OS users
 sudo mkdir -p /var/lib/couchdb
 sudo chown -R couchdb:couchdb /var/lib/couchdb
 sudo chmod go-rx /var/lib/couchdb
 
-# create the application log file and make sure its contents are not accessible to other users
+# create the application log file and make sure its contents are not accessible to other OS users
 sudo mkdir -p /var/log/couchdb
 sudo touch /var/log/couchdb/couch.log
 sudo chown -R couchdb:couchdb /var/log/couchdb
