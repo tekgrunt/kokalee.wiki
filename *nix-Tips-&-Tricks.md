@@ -21,8 +21,10 @@ sudo service blinky.service stop
 ## Setting up DNSMasq
 
 We need to update and then install networking tools
-	sudo apt-get update
-	sudo apt-get install dnsutils
+
+sudo apt-get update
+
+sudo apt-get install dnsutils
 
 Then we install DNSMasq
 
