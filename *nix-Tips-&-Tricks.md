@@ -30,6 +30,10 @@ Then we install DNSMasq
 
 sudo apt-get install -y dnsmasq  
 
+Then you can test with this: 
+
+dig @192.168.178.28 +short www.facebook.com 
+
 ## Device Config
 
 cd into /etc/hosts and set respective pi name to master and slave
