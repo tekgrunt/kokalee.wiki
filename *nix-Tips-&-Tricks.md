@@ -29,3 +29,9 @@ sudo apt-get install dnsutils
 Then we install DNSMasq
 
 sudo apt-get install -y dnsmasq  
+
+## Device Config
+
+cd into /etc/hosts and set respective pi name to master and slave
+
+change the password for the default user pi by running the passwd command. For now I am using 'neversaydie' but this should be made more secure and the whole thing should be mitigated by ssh key.
