@@ -47,3 +47,14 @@ This file holds the IP addresses of the DNS servers returned from the router. Th
 cd into /etc/hosts and set respective pi name to master and slave
 
 change the password for the default user pi by running the passwd command. For now I am using 'neversaydie' but this should be made more secure and the whole thing should be mitigated by ssh key.
+
+## Headless SSID Config
+
+sudo vim /boot/wpa_supplicant.conf
+
+Then...
+
+network={
+    ssid="«your_SSID»"
+    psk="«your_PSK»"
+}
