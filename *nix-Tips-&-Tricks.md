@@ -34,6 +34,14 @@ Then you can test with this:
 
 dig @192.168.178.28 +short www.facebook.com 
 
+## Debugging DNSMasq
+
+I was able to run the dig command above (pointed at the machine with the DNS server on it) and get back the expected IP. Once that was done I tried pointing the dig command directly at the router which had the machine with the DNS server set as the primary DNS server for the router through the UI config (192.168.0.1). The command seemed to hang and I was not sure where the problem was or how to approach it. Joel suggested I run:
+
+cat /etc/resolv.conf
+
+This file holds the IP addresses of the DNS servers returned from the router. The IPs recorded here after I ran the test sequence did not match what was set in the router which leads me to believe that the router is not returning the primary DNS server as it is set for some reason. The next step is to get the router to return the expected IP address as set in its conifg.
+
 ## Device Config
 
 cd into /etc/hosts and set respective pi name to master and slave
