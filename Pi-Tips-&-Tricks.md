@@ -5,13 +5,13 @@ This is a bit of a scratch pad at this point... I will be back to clean this up 
 ```service --status-all
 service --status-all | more
 service --status-all | grep ntpd
-service --status-all | less```
+service --status-all | less'''
 
 The services running on current config:
 
 ```blinky.service  
 mongodb.service 
-rocket.chat.service```
+rocket.chat.service'''
 
 check the status: 
 
