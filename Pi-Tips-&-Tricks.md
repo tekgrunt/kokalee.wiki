@@ -56,7 +56,7 @@ change the password for the default user pi by running the passwd command. For n
 
 ## Headless SSID Config
 
-sudo vim /boot/wpa_supplicant.conf
+sudo vim /etc/wpa_supplicant/wpa_supplicant.conf
 
 Then...
 
