@@ -24,6 +24,20 @@ start/stop a service: sudo <ServiceName> start/stop
 
 sudo service blinky.service stop
 
+Remove a Service
+
+systemctl stop [servicename]
+
+systemctl disable [servicename]
+
+rm /etc/systemd/system/[servicename]
+
+rm /etc/systemd/system/[servicename] symlinks that might be related
+
+systemctl daemon-reload
+
+systemctl reset-failed
+
 ## Setting up DNSMasq
 
 We need to update and then install networking tools
