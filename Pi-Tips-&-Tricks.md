@@ -1,5 +1,9 @@
 This is a bit of a scratch pad at this point... I will be back to clean this up :)
 
+## Headless Setup
+
+Headlessly set the SSID (wifi - network & password): https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
+
 ## Services
 
 service --status-all
