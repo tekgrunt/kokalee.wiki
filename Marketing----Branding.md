@@ -33,7 +33,7 @@ Base principles
 * Durability
 * Reliability
 
-Based on some of the advice I have received regarding our go-to-market plan I have updated some of the marketing snippets and made them less technically focused.
+Based on some of the advice I have received I have updated some of the marketing snippets and made them less technically focused.
 
 * In an area where no Internet connection is available, instantly allow groups of people to communicate with each other, share files and collect data offline using their existing phones, tablets and laptops.
 * Simple. Durable. Reliable.
