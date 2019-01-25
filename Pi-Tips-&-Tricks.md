@@ -6,13 +6,13 @@ Headlessly set the SSID (wifi - network & password): https://www.raspberrypi.org
 
 ## Services
 
-service --status-all
+> service --status-all
 
-service --status-all | more
+> service --status-all | more
 
-service --status-all | grep ntpd
+> service --status-all | grep ntpd
 
-service --status-all | less
+> service --status-all | less
 
 The services running on current config:
 
