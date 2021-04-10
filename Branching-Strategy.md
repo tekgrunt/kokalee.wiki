@@ -1,3 +1,0 @@
-All development should be performed on a feature branch. Ideally the feature branch name would be tied to a specific open issue but we do not have anything formalized that way yet. 
-
-All feature branches will be merged into a branch called development using the pull request process. Github instructions on making a PR can be found here: [Creating a pull request - User Documentation](https://help.github.com/articles/creating-a-pull-request/). After passing QA development can be merged into master. Finally, we will have a branch called release that will only be merged into when a set of work that is going out into production is ready.
