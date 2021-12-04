@@ -23,15 +23,11 @@ Mission statement draft idea...
 
 Expand capability at the edge of the network in order to empower teams and increase productivity.
 
-A spot for marketing drivel snippets...
-
 Base principles
 
 * Simple (ease-of-use)
 * Durability
 * Reliability
-
-Based on some of the advice I have received I have updated some of the marketing snippets and made them less technically focused.
 
 * In an area where no Internet connection is available, instantly allow groups of people to communicate with each other, share files and collect data offline using their existing phones, tablets and laptops.
 * Simple. Durable. Reliable.
